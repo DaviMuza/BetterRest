@@ -1,0 +1,303 @@
+{
+  "activityEntities" : [
+    "trainingStarted",
+    [
+      {
+        "createdDate" : "2026-03-27T14:24:53Z",
+        "event" : "trainingStarted",
+        "id" : "B463F1D0-0C90-4308-9358-6FE014613709",
+        "subtitle" : "BetterRest 1",
+        "title" : "Training Started"
+      }
+    ],
+    "trainingDataAdded",
+    [
+      {
+        "createdDate" : "2026-03-27T14:22:41Z",
+        "event" : "trainingDataAdded",
+        "id" : "A9841B2C-439E-41A4-B351-B588E5E4C12B",
+        "subtitle" : "BetterRest.csv",
+        "title" : "Training Data Added"
+      }
+    ],
+    "trainingFinished",
+    [
+      {
+        "createdDate" : "2026-03-27T14:24:53Z",
+        "event" : "trainingFinished",
+        "id" : "B2297194-CA0C-4D6B-80B4-E3EF9DA8747D",
+        "subtitle" : "BetterRest 1",
+        "title" : "Training Completed"
+      }
+    ],
+    "experimentCreated",
+    [
+      {
+        "createdDate" : "2026-03-27T14:17:18Z",
+        "event" : "experimentCreated",
+        "id" : "E4E53479-B589-4194-96BF-AD204A62E019",
+        "subtitle" : "BetterRest 1",
+        "title" : "Model Source Created"
+      }
+    ]
+  ],
+  "contentDataResult" : {
+    "createdDate" : "2026-03-27T14:22:41Z"
+  },
+  "createdDate" : "2026-03-27T14:17:18Z",
+  "evaluationContainerEntity" : {
+    "createdDate" : "2026-03-27T14:24:53Z",
+    "evaluationEntities" : [
+      {
+        "analysedDataType" : "none",
+        "createdDate" : "2026-03-27T14:24:53Z",
+        "dataResult" : {
+
+        },
+        "id" : "466a51d0-3581-48a1-b257-02e3872442bb"
+      }
+    ],
+    "id" : "07ef018a-571e-4c4b-a301-e61b0a1e8869",
+    "modifiedDate" : "2026-03-27T14:24:53Z",
+    "previewType" : "tabularRegressor",
+    "testingEvaluationEntity" : {
+      "analysedDataType" : "none",
+      "createdDate" : "2026-03-27T14:17:18Z",
+      "dataResult" : {
+        "createdDate" : "2026-03-27T14:22:41Z"
+      },
+      "id" : "7f11644a-b5be-4bee-bcb5-3213dde2f3c5"
+    },
+    "trainingEvaluationEntity" : {
+      "analysedDataType" : "none",
+      "createdDate" : "2026-03-27T14:17:18Z",
+      "dataResult" : {
+        "createdDate" : "2026-03-27T14:22:41Z",
+        "dataAnalysis" : {
+          "classifierAnalysis" : {
+
+          },
+          "issues" : [
+            {
+              "description" : "Data has 10000 rows",
+              "severity" : "info"
+            }
+          ],
+          "objectDetectorAnalysis" : {
+            "details" : {
+
+            }
+          },
+          "regressorAnalysis" : {
+            "targetRange" : [
+              19216,
+              45224
+            ]
+          },
+          "summary" : {
+            "canUseValidation" : 1,
+            "sampleCount" : 10000
+          }
+        },
+        "dataSourceID" : "8E1A35F0-0A91-4050-BA10-55795FCFDED9",
+        "dataURL" : "file:///Users/davimuza/Downloads/HackingWithSwift-main-2/SwiftUI/project4-files/BetterRest.csv",
+        "itemsCount" : 10000,
+        "targetRange" : [
+          19216,
+          45224
+        ]
+      },
+      "dataSourceID" : "8E1A35F0-0A91-4050-BA10-55795FCFDED9",
+      "evaluationResult" : {
+        "generalRegressor" : {
+          "maximumError" : 700.7884351177563,
+          "rootMeanSquaredError" : 177.06208892898567
+        }
+      },
+      "id" : "5d312fb2-196b-4e2a-b917-10a8afd83001"
+    },
+    "validationEvaluationEntity" : {
+      "analysedDataType" : "auto",
+      "createdDate" : "2026-03-27T14:17:18Z",
+      "dataResult" : {
+        "createdDate" : "2026-03-27T14:22:41Z"
+      },
+      "evaluationResult" : {
+        "generalRegressor" : {
+          "maximumError" : 694.8439790218545,
+          "rootMeanSquaredError" : 176.87807805762276
+        }
+      },
+      "id" : "64e37b31-657c-4f58-85a1-a8689adb045c"
+    }
+  },
+  "evaluationEntity" : {
+    "analysedDataType" : "none",
+    "dataResult" : {
+
+    },
+    "id" : "64032c40-77ee-4f0a-abdd-1308b00d4673"
+  },
+  "evaluationState" : "uninitialized",
+  "id" : "255531A2-C946-4C3D-BE1C-64A29C6E3E20",
+  "modelEntity" : {
+    "createdDate" : "2026-03-27T14:17:18Z",
+    "experimentID" : "255531A2-C946-4C3D-BE1C-64A29C6E3E20",
+    "id" : "AE42CE3C-F65A-4FAF-8807-7675D24367DC",
+    "modelURL" : "Models/BetterRest%201.mlmodel",
+    "modifiedDate" : "2026-03-27T14:17:18Z",
+    "title" : "",
+    "version" : "1.0"
+  },
+  "modifiedDate" : "2026-03-27T14:24:53Z",
+  "preferredFilename" : "BetterRest 1",
+  "settingEntity" : {
+    "algorithmType" : "maxEnt",
+    "augmentations" : [
+
+    ],
+    "featureNames" : [
+      "wake",
+      "estimatedSleep",
+      "coffee"
+    ],
+    "generalRegressorType" : {
+      "auto" : {
+
+      }
+    },
+    "handActionClassifierAugmentations" : [
+
+    ],
+    "handPoseClassifierAugmentations" : [
+
+    ],
+    "harVideoAugmentations" : 0,
+    "seedType" : "default",
+    "styleTransferAlgorithmType" : "image",
+    "suggestedColumnTypes" : [
+      "Double",
+      "Double",
+      "Double",
+      "Double"
+    ],
+    "suggestedColumnValues" : [
+      "31.500,00, 32.400,00, 26.100,00, 40.500,00, 19.800,00, 27.000,00, 20.700,00, 21.600,00, 41.400,00, 34.200,00, 21.600,00, 78.300,00, 32.400,00, 28.800,00, 18.900,00, 18.000,00, 28.800,00, 18.000,00, 7.200,00, 35.100,00, 24.300,00, 35.100,00, 34.200,00, 27.900,00, 30.600,00, 69.300,00, 35.100,00, 34.200,00, 34.200,00, 23.400,00",
+      "9,00, 5,00, 6,50, 8,75, 6,00, 7,50, 9,25, 6,00, 9,25, 6,75, 5,25, 9,25, 10,00, 8,75, 8,25, 6,25, 10,00, 6,25, 10,00, 9,50, 5,00, 7,50, 6,25, 8,00, 8,00, 6,50, 8,00, 10,00, 8,25, 8,00",
+      "6,00, 2,00, 10,00, 4,00, 3,00, 1,00, 1,00, 3,00, 5,00, 8,00, 3,00, 8,00, 2,00, 3,00, 1,00, 2,00, 3,00, 2,00, 1,00, 4,00, 2,00, 1,00, 1,00, 4,00, 3,00, 7,00, 4,00, 4,00, 1,00, 3,00",
+      "38.230,00, 20.180,00, 31.989,00, 35.258,00, 24.487,00, 28.300,00, 34.548,00, 24.557,00, 37.836,00, 31.340,00, 21.874,00, 40.405,00, 38.076,00, 34.265,00, 30.936,00, 24.665,00, 39.007,00, 24.578,00, 37.267,00, 37.878,00, 20.220,00, 28.400,00, 23.882,00, 32.427,00, 31.699,00, 29.670,00, 32.789,00, 39.792,00, 30.935,00, 31.701,00"
+    ],
+    "suggestedColumns" : [
+      "wake",
+      "estimatedSleep",
+      "coffee",
+      "actualSleep"
+    ],
+    "targetColumn" : "actualSleep",
+    "taskType" : "generalRegresor",
+    "transferLearningEmbeddingType" : "dynamic"
+  },
+  "snapshotRole" : {
+    "withoutSnapshots" : 0
+  },
+  "state" : "trained",
+  "title" : "BetterRest 1",
+  "trainingEntity" : {
+    "analysedDataType" : "datasource",
+    "checkpointMetrics" : {
+
+    },
+    "dataResult" : {
+      "columnTypes" : [
+        "Double",
+        "Double",
+        "Double",
+        "Double"
+      ],
+      "columnValues" : [
+        "31.500,00, 32.400,00, 26.100,00, 40.500,00, 19.800,00, 27.000,00, 20.700,00, 21.600,00, 41.400,00, 34.200,00, 21.600,00, 78.300,00, 32.400,00, 28.800,00, 18.900,00, 18.000,00, 28.800,00, 18.000,00, 7.200,00, 35.100,00, 24.300,00, 35.100,00, 34.200,00, 27.900,00, 30.600,00, 69.300,00, 35.100,00, 34.200,00, 34.200,00, 23.400,00",
+        "9,00, 5,00, 6,50, 8,75, 6,00, 7,50, 9,25, 6,00, 9,25, 6,75, 5,25, 9,25, 10,00, 8,75, 8,25, 6,25, 10,00, 6,25, 10,00, 9,50, 5,00, 7,50, 6,25, 8,00, 8,00, 6,50, 8,00, 10,00, 8,25, 8,00",
+        "6,00, 2,00, 10,00, 4,00, 3,00, 1,00, 1,00, 3,00, 5,00, 8,00, 3,00, 8,00, 2,00, 3,00, 1,00, 2,00, 3,00, 2,00, 1,00, 4,00, 2,00, 1,00, 1,00, 4,00, 3,00, 7,00, 4,00, 4,00, 1,00, 3,00",
+        "38.230,00, 20.180,00, 31.989,00, 35.258,00, 24.487,00, 28.300,00, 34.548,00, 24.557,00, 37.836,00, 31.340,00, 21.874,00, 40.405,00, 38.076,00, 34.265,00, 30.936,00, 24.665,00, 39.007,00, 24.578,00, 37.267,00, 37.878,00, 20.220,00, 28.400,00, 23.882,00, 32.427,00, 31.699,00, 29.670,00, 32.789,00, 39.792,00, 30.935,00, 31.701,00"
+      ],
+      "columns" : [
+        "wake",
+        "estimatedSleep",
+        "coffee",
+        "actualSleep"
+      ],
+      "createdDate" : "2026-03-27T14:22:41Z",
+      "dataAnalysis" : {
+        "classifierAnalysis" : {
+
+        },
+        "issues" : [
+          {
+            "description" : "Data has 10000 rows",
+            "severity" : "info"
+          }
+        ],
+        "objectDetectorAnalysis" : {
+          "details" : {
+
+          }
+        },
+        "regressorAnalysis" : {
+          "targetRange" : [
+            19216,
+            45224
+          ]
+        },
+        "summary" : {
+          "canUseValidation" : 1,
+          "sampleCount" : 10000
+        }
+      },
+      "dataSourceID" : "8E1A35F0-0A91-4050-BA10-55795FCFDED9",
+      "dataURL" : "file:///Users/davimuza/Downloads/HackingWithSwift-main-2/SwiftUI/project4-files/BetterRest.csv",
+      "itemsCount" : 10000,
+      "targetRange" : [
+        19216,
+        45224
+      ]
+    },
+    "dataSourceID" : "8E1A35F0-0A91-4050-BA10-55795FCFDED9",
+    "featureExtractionCheckpointMayBeAvailable" : false,
+    "finishTime" : "2026-03-27T14:24:53Z",
+    "progress" : [
+
+    ],
+    "snapshottableCheckpoints" : {
+
+    },
+    "startTime" : "2026-03-27T14:24:53Z",
+    "trainingAccuracy" : 177.06208892898567,
+    "trainingResults" : {
+      "generalRegressor" : {
+        "maximumError" : 700.7884351177563,
+        "rootMeanSquaredError" : 177.06208892898567
+      }
+    },
+    "validationAccuracy" : 176.87807805762276,
+    "validationResults" : {
+      "generalRegressor" : {
+        "maximumError" : 694.8439790218545,
+        "rootMeanSquaredError" : 176.87807805762276
+      }
+    }
+  },
+  "validationEntity" : {
+    "analysedDataType" : "auto",
+    "dataResult" : {
+      "createdDate" : "2026-03-27T14:22:41Z"
+    },
+    "splitOptions" : {
+      "strategy" : {
+        "automatic" : {
+
+        }
+      }
+    }
+  },
+  "version" : "1.0"
+}

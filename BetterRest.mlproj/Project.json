@@ -1,0 +1,29 @@
+{
+  "activityEntities" : [
+    "projectCreated",
+    [
+      {
+        "createdDate" : "2026-03-27T14:17:17Z",
+        "event" : "projectCreated",
+        "id" : "BE14C920-6A80-47EF-AD63-CC0E911D4FE4",
+        "subtitle" : "BetterRest",
+        "title" : "Project Created"
+      }
+    ]
+  ],
+  "authorName" : "Davi Muza",
+  "createdDate" : "2026-03-27T14:17:17Z",
+  "description" : "",
+  "id" : "6F437079-5745-4136-BDD5-8DD1D00ED779",
+  "license" : "",
+  "location" : "",
+  "modifiedDate" : "2026-03-27T14:17:17Z",
+  "projectName" : "BetterRest",
+  "settingsEntity" : {
+    "snapshotOnExtendTraining" : true,
+    "snapshotOnResumeTraining" : false
+  },
+  "taskType" : "generalRegresor",
+  "title" : "Tabular Regression",
+  "version" : "1.1"
+}
